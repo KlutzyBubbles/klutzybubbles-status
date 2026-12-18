@@ -1,7 +1,7 @@
 url: https://app.plex.tv/
-status: down
-code: 404
-responseTime: 28
-lastUpdated: 2026-12-18T11:03:18.418Z
+status: up
+code: 200
+responseTime: 142
+lastUpdated: 2026-12-18T12:46:35.515Z
 startTime: 2025-04-21T12:01:03.884Z
 generator: Upptime <https://github.com/upptime/upptime>
